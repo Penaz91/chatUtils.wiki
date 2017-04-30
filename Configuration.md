@@ -18,6 +18,8 @@
 
 **capsReplacement** If enabled, the capital letters will be replaced with lowercase counterparts, as well as warning the player who triggered the detector. If Disabled, there will be just a warning.
 
+**minCapsSize** Defines how many letters a message needs to have for the plugin to start counting capital letters.
+
 **stringReplacement** This is quite interesting, in fact it allows for strings to be replaced, according to the **stringList** map, so if you type "Visit our website at !website", people in chat will see "Visit our website at http://your_website_here.com"
 
 **mentions** Allows to poke people in chat, by writing @<theirUsername>, so if you type @James in chat, James will receive a notification sound, defined in the **notificationSound** variable.
