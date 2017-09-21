@@ -2,6 +2,7 @@ ChatUtils features some interesting chat control commands:
 
 - **/cu cc** Allows to clear chat, people with the __chatUtils.bypasscc__ permission won't see their chat cleared, so their workflow won't be disrupted
 - **/cu ld** Allows to put chat in lockdown mode, nobody besides the people with the __chatUtiles.bypassld__ will be allowed to speak.
+- **/cu kw** Shows in-game the available keywords and their replacements (alias of **/cu keywords**)
 
 As well as some features like:
 
