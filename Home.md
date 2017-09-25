@@ -7,3 +7,5 @@ ChatUtils is an bare-bones chat management plugin that includes
 - Mentions
 - String Replacements
 - Chat Cooldowns to avoid spam
+- Automated Broadcasts
+- Chat Lockdown
