@@ -10,3 +10,4 @@ As well as some features like:
 - **Mentions** Allowing players to mention other players, which will receive an acoustic signal (Example: @James)
 - **Chat Cooldowns** To avoid spambots quickly filling chat.
 - **Capitals Letter limitation** To avoid players shouting too much
+- **Automatic Broadcasts** To inform your players about server features
